@@ -1,5 +1,12 @@
 ## Hi there 👋
 
+In this repository, you can find two different Python projects.
+Specifically, I worked on data insertion into the DB and machine learning.
+
+For insertion, I used Python libraries for connections to MySQL (specifically, I used MariaDB as the database), setting up data insertion via the input method via the dedicated web page.
+
+For machine learning, I used the iris library for data. By inserting specific parameters, the Flask application can perform a search in the database.
+
 <!--
 **MichelangeloAg2/MichelangeloAg2** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
