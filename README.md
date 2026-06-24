@@ -1,23 +1,70 @@
-## Hi there 👋
+# 👋 Ciao, sono Michelangelo!
 
-In this repository, you can find two different Python projects.
-Specifically, I worked on data insertion into the DB and machine learning.
+## 🇮🇹 Italiano
 
-For insertion, I used Python libraries for connections to MySQL (specifically, I used MariaDB as the database), setting up data insertion via the input method via the dedicated web page.
+Sono uno sviluppatore **Full Stack Web Developer** appassionato di tecnologia, sviluppo web e creazione di applicazioni moderne, scalabili ed efficienti.
 
-For machine learning, I used the iris library for data. By inserting specific parameters, the Flask application can perform a search in the database.
+Mi occupo della progettazione e dello sviluppo di applicazioni web complete, dalla realizzazione dell'interfaccia utente fino alla gestione del backend e dei database.
 
-<!--
-**MichelangeloAg2/MichelangeloAg2** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Tecnologie e Linguaggi
 
-Here are some ideas to get you started:
+* HTML5
+* CSS3
+* SCSS
+* Bootstrap
+* JavaScript
+* TypeScript
+* RxJS
+* Angular
+* PHP
+* Laravel
+* MySQL
+* Python
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Cosa faccio
+
+* Sviluppo di applicazioni web responsive
+* Realizzazione di dashboard e gestionali
+* Creazione e integrazione di API REST
+* Sviluppo frontend con Angular
+* Sviluppo backend con PHP e Laravel
+* Progettazione e gestione database MySQL
+* Ottimizzazione delle performance e della user experience
+
+---
+
+# 👋 Hi there, it's me, Michelangelo!
+
+## 🇬🇧 English
+
+I am a **Full Stack Web Developer** passionate about technology, web development, and building modern, scalable, and efficient applications.
+
+I work on the complete development lifecycle of web applications, from designing intuitive user interfaces to implementing robust backend architectures and database management solutions.
+
+### Technologies & Languages
+
+* HTML5
+* CSS3
+* SCSS
+* Bootstrap
+* JavaScript
+* TypeScript
+* RxJS
+* Angular
+* PHP
+* Laravel
+* MySQL
+* Python
+
+### What I Do
+
+* Responsive web application development
+* Dashboard and management system development
+* REST API design and integration
+* Frontend development with Angular
+* Backend development with PHP and Laravel
+* MySQL database design and management
+* Performance optimization and user experience improvement
+
+📫 Feel free to connect with me and explore my projects.
+
